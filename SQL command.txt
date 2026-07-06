@@ -1,0 +1,2 @@
+cd "d:\FOC PROJECT\otp-login-app\backend"
+python db_access.py --list-users

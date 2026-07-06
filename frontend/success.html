@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logged in</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card center">
+    <div class="success-icon">✓</div>
+    <h1 id="welcomeHeading">You're logged in</h1>
+    <p class="subtitle">Signed in as <strong id="emailDisplay">-</strong></p>
+    <button id="logoutBtn">Log out</button>
+  </div>
+
+  <script>
+    const name = sessionStorage.getItem("otp_name");
+    document.getElementById("emailDisplay").textContent = sessionStorage.getItem("otp_email") || "-";
+    if (name) document.getElementById("welcomeHeading").textContent = `Welcome, ${name}`;
+
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      sessionStorage.removeItem("otp_email");
+      sessionStorage.removeItem("otp_name");
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>

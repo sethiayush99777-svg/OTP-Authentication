@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verify OTP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="badge">Step 2 of 2</div>
+    <h1>Enter the code</h1>
+    <p class="subtitle">We sent a 6-digit code to <strong id="emailDisplay">your email</strong>. It expires in 5 minutes.</p>
+
+    <form id="otpForm">
+      <label for="otp">One-time code</label>
+      <input type="text" id="otp" class="otp-input" maxlength="6" inputmode="numeric" placeholder="------" required />
+
+      <button type="submit" id="verifyBtn">Verify &amp; Login</button>
+    </form>
+
+    <div class="footer-row">
+      <span>Didn't get it?</span>
+      <button type="button" class="link-btn" id="resendBtn">Resend code</button>
+    </div>
+
+    <p class="message" id="msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
